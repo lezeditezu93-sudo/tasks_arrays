@@ -296,43 +296,184 @@
 
 // Сборка новых массивов через push и for...of
 
+
+
 // 11. Создай пустой массив const squares = []. 
 // Пройдись циклом for...of по массиву [2, 3, 4, 5] и добавь в squares квадрат каждого числа. Выведи squares. Ожидается: [4, 9, 16, 25].
 
-const squares = [];
-const nums = [2, 3, 4, 5];
-for (let num of nums) {
-    console.log(squares.push(num * num));
+// + Решение +
+// const squares = [];
+// const nums = [2, 3, 4, 5];
+// for (let num of nums) {
+//     squares.push(num * num);
     
-}
+// }
+
+// console.log(squares);
+
+
+
 
 
 // 12. Дан массив const prices = [100, 200, 300]. 
 // Создай новый массив const discounted = [], куда с помощью for...of и push добавь цены со скидкой 10% (умноженные на 0.9). Выведи discounted.
 
+// + Решение +
+// const prices = [100, 200, 300];
+// const discounted = [];
+
+// for (let price of prices) {
+//     discounted.push(price * 0.9);
+     
+// }
+
+// console.log(discounted);
+
+
+
 // 13. Дан массив const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]. 
 // Собери в новый массив const evens = [] только чётные числа. Выведи evens.
+
+// + Решение +
+// const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// const evens = [];
+
+// for (let num of nums) {
+//     if (num % 2 === 0) {
+//         evens.push(num)
+//     }
+// }
+
+// console.log(evens);
+
+
 
 // 14. Дан массив const words = ['js', 'html', 'css']. 
 // Создай новый массив const upperWords = [] и добавь туда каждое слово в верхнем регистре (используй .toUpperCase()). Ожидается: ['JS', 'HTML', 'CSS'].
 
+// + Решение +
+// const words = ['js', 'html', 'css'];
+// const upperWords = [];
+
+// for (let word of words) {
+//     upperWords.push(word.toUpperCase());
+    
+// }
+
+// console.log(upperWords);
+
+
+
+
 // 15. Создай пустой массив const result = []. 
 // Пройдись по массиву ['да', 'нет', 'да', 'нет'] и добавь в result: вместо 'да' — true, вместо 'нет' — false. Выведи result.
+
+// + Решение +
+// const result = [];
+// const answers = ['да', 'нет', 'да', 'нет'];
+// for (let answer of answers) {
+//     if (answer === "да") {
+//         result.push("true")
+//     }
+
+//     if (answer === "нет") {
+//         result.push("false")
+//     }
+// }
+
+// console.log(result);
+
+
+
 
 // 16. Дан массив const nums = [10, 20, 30]. Создай пустой массив const result = []. 
 // Добавь в него каждый элемент исходного массива, а сразу после каждого элемента — число 0. Ожидается: [10, 0, 20, 0, 30, 0].
 
+// + Решение +
+// const nums = [10, 20, 30];
+// const result = [];
+
+// for (let num of nums) {
+//     result.push(num, 0);
+    
+// }
+
+// console.log(result);                    // Надеялся на ошибку, но вышло то, что нужно)
+
+
+
+
 // 17. Дан массив const raw = [5, -3, 8, -1, 0, -7, 4]. 
 // Собери в новый массив const positive = [] только числа больше нуля. Выведи positive.
+
+// + Решение +
+// const raw = [5, -3, 8, -1, 0, -7, 4];
+// const positive = [];
+
+// for (let oneRaw of raw) {
+//     if (oneRaw > 0) {
+//         positive.push(oneRaw)
+//     }
+// }
+
+// console.log(positive);
+
+
+
 
 // 18. Создай пустой массив const result = []. 
 // Пройдись for...of по массиву [1, 2, 3, 4, 5, 6] и добавь в result: если число меньше 4 — прибавь к нему 10, иначе — отними 1. Ожидается: [11, 12, 13, 3, 4, 5].
 
+
+// + Решение +
+// const result = [];
+// const nums = [1, 2, 3, 4, 5, 6];
+
+// for (let num of nums) {
+//     if (num < 4) {
+//         result.push(num + 10)
+//     }
+
+//     else {
+//         result.push(num - 1)
+//     }
+// }
+
+// console.log(result);
+
+
+
 // 19. Дан массив const names = ['Иван', 'Мария', 'Пётр', 'Елена', 'Ян']. 
 // Собери в новый массив const shortNames = [] только имена короче 5 символов. Выведи shortNames.
 
+// + Решение +
+// const names = ['Иван', 'Мария', 'Пётр', 'Елена', 'Ян'];
+// const shortNames = [];
+
+// for (let name of names) {
+//     if (name.length<5) {
+//         shortNames.push(name)
+//     }
+// }
+
+// console.log(shortNames);
+
+
+
+
 // 20. Дан массив const symbols = ['*', '#', '@']. 
 // С помощью for...of и push собери новый массив, где каждый символ повторён трижды: ['*', '*', '*', '#', '#', '#', '@', '@', '@'].
+
+
+// + Решение +
+// const symbols = ['*', '#', '@'];
+// const arr = [];
+// for (let symbol of symbols) {
+//     arr.push(symbol, symbol, symbol)
+// }
+
+// console.log(arr);                               // Почему консоль выводит итоговый массив в 3 строки? Это я где то перенос строки написал?
+
 
 
 
@@ -341,29 +482,115 @@ for (let num of nums) {
 // 21. Даны массивы const part1 = [1, 2, 3] и const part2 = [4, 5, 6]. 
 // Объедини их в один массив const all = ... через concat и выведи в консоль.
 
+// + Решение +
+// const part1 = [1, 2, 3];
+// const part2 = [4, 5, 6];
+// const all = part1.concat(part2)
+
+// console.log(all);
+
+
+
 // 22. Дан массив const path = ['Users', 'Admin', 'Documents', 'file.txt']. 
 // Склей элементы в строку пути через join('/'). Ожидается: "Users/Admin/Documents/file.txt".
+
+// + Решение +
+// const path = ['Users', 'Admin', 'Documents', 'file.txt'];
+// console.log(path.join("/"));
+ 
+
 
 // 23. Дан массив const letters = ['П', 'р', 'и', 'в', 'е', 'т']. 
 // Склей буквы в одно слово без пробелов с помощью join(''). Ожидается: "Привет".
 
+// + Решение +
+// const letters = ['П', 'р', 'и', 'в', 'е', 'т'];
+
+// console.log(letters.join(""));
+
+
+
 // 24. Даны три массива: ['понедельник', 'вторник'], ['среда'], ['четверг', 'пятница']. 
 // Собери их через concat и склей в строку через join(', ').
+
+// + Решение + 
+// const arr1 = ['понедельник', 'вторник'];
+// const arr2 = ['среда'];
+// const arr3 = ['четверг', 'пятница'];
+// const all = arr1.concat(arr2, arr3)
+// console.log(all.join(", "))
+
+
+
 
 // 25. Дан массив const time = ['14', '30', '05']. 
 // Собери из него время в формате "14:30:05" с помощью join.
 
+// + Решение +
+// const time = ['14', '30', '05'];
+// console.log(time.join(":"));
+
+
+
+
 // 26. Даны массивы const front = ['React', 'Vue'] и const back = ['Node', 'Express']. 
 // Собери их в один массив через concat, а затем добавь в конец нового массива строку 'PostgreSQL' через push. Выведи результат.
+
+// + Решение +
+// const front = ['React', 'Vue'];
+// const back = ['Node', 'Express'];
+// const all = back.concat(back)
+
+// all.push("PostgreSQL")
+// console.log(all);
+
+
+
 
 // 27. Дан массив const items = ['Хлеб', 'Молоко', 'Сыр']. 
 // Склей элементы через join('\n'), чтобы каждый продукт вывелся с новой строки.
 
+// + Решение +
+// const items = ['Хлеб', 'Молоко', 'Сыр'];
+// console.log(items.join("\n"));
+
+
+
 // 28. Даны массивы ['https:/'], ['example.com', 'blog', 'post-1']. 
 // Объедини их через concat и склей через join('/'), чтобы получилась ссылка "https://example.com".
+
+// + Решение +
+// const arr1 = ['https:/'];
+// const arr2 = ['example.com', 'blog', 'post-1'];
+// const all = arr1.concat(arr2)
+// console.log(all.join("/"));
+
+
+
 
 // 29. Дан массив const words = ['Я', 'учу', 'JavaScript']. 
 // Склей слова через join('_') и выведи результат в консоль. Ожидается: "Я_учу_JavaScript".
 
+// + Решение +
+// const words = ['Я', 'учу', 'JavaScript'];
+
+// console.log(words.join("_"));
+
+
+
 // 30. Даны массивы const a = [1, 2] и const b = [3, 4]. 
 // Объедини их через concat, а затем пройдись по полученному массиву циклом for...of и выведи каждый элемент, умноженный на 10.
+
+// + Решение +
+// const a = [1, 2];
+// const b = [3, 4];
+
+// const nums = a.concat(b)
+
+// for (let num of nums) {
+//     const all = num * 10;
+//     console.log(all);
+    
+// }
+
+
