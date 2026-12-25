@@ -594,3 +594,164 @@
 // }
 
 
+// Задание от Тани на if else
+
+// 1. Больше или меньше. Объяви переменную let n = 7. Если n > 10 — выведи в консоль "большое", иначе — "маленькое".
+
+// + Решение +
+// let n = 7;
+// let enterNumber = prompt("Введите число");
+
+// if (Number(enterNumber) > n) {
+//     console.log("большое")
+    
+// }
+
+// else if (Number(enterNumber) === n) {
+//     console.log("равно");
+    
+// }
+
+// else {
+//     console.log("маленькое")
+    
+// }                                                // Подсмотрел с else if 
+
+// 2. Чётное или нечётное. Объяви число. 
+// С помощью оператора % проверь, делится ли оно на 2. Выведи "чётное" или "нечётное".
+
+// + Решение +
+// let enterNumber = prompt("Введите число");
+// if (enterNumber % 2 === 0) {
+//     console.log("четное")
+    
+// }
+
+// else {
+//     console.log("нечетное")
+    
+// }
+
+// 3. Проверка возраста. Спроси у пользователя возраст через prompt("Сколько вам лет?"). 
+// Если ему 18 или больше — alert("Доступ разрешён"), иначе — alert("Доступ запрещён"). 
+
+// + Решение +
+// let enterNumber = prompt("Сколько вам лет");
+
+// if (Number(enterNumber) >= 18) {
+//     alert("Доступ разрешен")
+// }
+
+// else {
+//     alert("Доступ запрещен")
+// }
+
+// 4. Пароль. Сохрани правильный пароль в переменной ("qwerty123"). Спроси пароль через prompt. 
+// Если совпал — alert("Верно!"), иначе — alert("Неверный пароль").
+
+// + Решение +
+// const password = "qwerty123"
+// let enterPassword = prompt("Введите пароль");
+
+// if (enterPassword === password) {
+//     alert("Верно!")
+// }
+
+// else {
+//     alert("Неверный пароль")
+// }
+
+// 5. Знак числа. Спроси число через prompt. Выведи через alert: "положительное", "отрицательное" или "ноль".
+
+// + Решение + 
+// let enterNumber = prompt("Введите число");
+// if (Number(enterNumber) > 0) {
+//     alert("пололжительное")
+// }
+
+// else if (Number(enterNumber) < 0) {
+//     alert("отрицательный")
+// }
+
+// else {alert("ноль")
+// }
+
+// 6. Оценка по баллам. Спроси балл (0–100) через prompt. Правила: 90+ → "Отлично", 75+ → "Хорошо", 60+ → "Удовлетворительно", иначе → "Не сдано". 
+// Покажи результат через alert.
+
+
+// - Не сработало - 
+// let enterCount = prompt("введите количество баллов");
+
+// if (Number(enterCount) >= 90) {
+//     alert("отлично")
+// }
+
+// else if ( 75 <= (Number(enterCount)) < 90) {
+//     alert("хорошо")
+// }
+
+// else if ( 60 <= (Number(enterCount)) < 75) {
+//     alert("удовлетворительно")
+// }
+
+// else {
+//     alert("не сдано")
+// }
+
+
+
+// + Решение +                                          //Тут подсмотрел про && 
+// let enterCount = prompt("введите количество баллов");
+
+// if (Number(enterCount) >= 90 
+// && Number(enterCount) <= 100) {
+//     alert("отлично")
+// }
+
+// else if (Number(enterCount) >= 75 
+// && Number(enterCount) < 90) {
+//     alert("хорошо")
+// }
+
+// else if (Number(enterCount) >= 60 
+// && Number(enterCount) < 75) {
+//     alert("удовлетворительно")
+// }
+
+// else if (Number(enterCount) < 60) {
+//     alert("не сдано")
+// }
+
+// else {
+//     alert("неверное количество баллов")
+// }
+
+
+
+
+// 7. Логин и пароль. Спроси логин и пароль двумя prompt. Если логин "admin" и пароль "1234" → alert("Привет, админ!"). 
+// Если логин верный, а пароль нет → alert("Неверный пароль"). Если логин неизвестен → alert("Нет такого пользователя").
+
+
+// + Решение +                                              // местами перепутал ! севчала написал ==!
+// const login = "admin";
+// const password = "1234"
+
+// let enterLogin = prompt("введите логин");
+// let enterPassword = prompt("введите пароль");
+
+// if (enterLogin === login
+// && enterPassword === password) {
+//     alert("привет, админ!")
+// }
+
+// else if (enterLogin === login
+// && enterPassword !== password) {
+//     alert("неверный пароль")
+// }
+
+// else if (enterLogin !== login
+// && enterPassword === password) {
+//     alert("нет такого пользователя")
+// }
